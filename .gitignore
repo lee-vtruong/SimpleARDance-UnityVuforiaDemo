@@ -1,0 +1,71 @@
+# --- OS Specific (Cho MacBook của bạn) ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Unity Standard (Bắt buộc phải có) ---
+# Thư mục Library chứa cache rất nặng, Unity tự tạo lại được -> BỎ QUA
+/[Ll]ibrary/
+# Thư mục Temp và Obj là file tạm khi chạy -> BỎ QUA
+/[Tt]emp/
+/[Oo]bj/
+# Thư mục Logs chứa file báo cáo lỗi runtime -> BỎ QUA
+/[Ll]ogs/
+# Thư mục UserSettings chứa cách sắp xếp cửa sổ của riêng bạn -> BỎ QUA
+/[Uu]ser[Ss]ettings/
+
+# --- Builds (File xuất ra điện thoại) ---
+/[Bb]uild/
+/[Bb]uilds/
+*.apk
+*.aab
+*.unitypackage
+
+# --- IDE (File do Visual Studio / VS Code tạo ra) ---
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# --- Vuforia & Plugins Specific ---
+# Bỏ qua các file backup nếu có
+sysinfo.txt
+crash_report.xml
+
+# --- Meta files ---
+# Không bao giờ được ignore file .meta (trừ khi file gốc bị ignore)
+!/[Aa]ssets/**/*.meta
+
+# --- User Specific based on your 'ls' ---
+# Nếu thư mục QCAR này tự sinh ra khi chạy app thì bỏ qua.
+# Nhưng nếu nó chứa database Vuforia bạn tải về thì GIỮ LẠI (xóa dòng dưới nếu cần giữ).
+# /[Qq][Cc][Aa][Rr]/.DS_Store
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.apk
+*.unitypackage
+.idea/
+.vscode/
